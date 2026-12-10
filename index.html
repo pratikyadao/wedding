@@ -338,24 +338,10 @@
 
   <canvas id="petals-canvas"></canvas>
 
-  <div id="wedding-audio-bar" class="fixed bottom-5 right-4 z-50 flex items-center gap-2 bg-[#faf7f2]/95 backdrop-blur-md border border-[#d4af37]/50 shadow-[0_8px_25px_rgba(0,0,0,0.15)] rounded-full pl-3.5 pr-2 py-1.5 transition-all">
-    <button id="music-toggle" type="button" class="flex items-center gap-2 cursor-pointer focus:outline-none" title="Toggle background music">
-      <span id="music-soundwave" class="flex items-end gap-0.5 h-4 w-3.5">
-        <span class="w-1 bg-[#c59b5f] rounded-full animate-pulse" style="height: 70%;"></span>
-        <span class="w-1 bg-[#1b382b] rounded-full animate-pulse" style="height: 100%;"></span>
-        <span class="w-1 bg-[#c59b5f] rounded-full animate-pulse" style="height: 45%;"></span>
-      </span>
-      <div class="flex flex-col text-left pr-1 max-w-[135px] sm:max-w-[170px]">
-        <span class="font-serif text-[11px] text-[#333333] font-semibold truncate leading-tight">Wedding Song</span>
-        <span class="font-sans text-[8.5px] text-[#c59b5f] tracking-wider truncate leading-tight">Background Music</span>
-      </div>
-    </button>
-    <a href="https://open.spotify.com/track/5EzxMOsEbQFHDhLu2aarFY" target="_blank" rel="noopener noreferrer" title="Listen on Spotify" class="w-7 h-7 rounded-full bg-[#1DB954]/15 hover:bg-[#1DB954] text-[#1DB954] hover:text-white flex items-center justify-center transition-colors">
-      <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
-    </a>
-    <button id="music-play-btn" type="button" class="w-8 h-8 rounded-full bg-[#1b382b] text-[#faf7f2] hover:bg-[#1b382b]/90 flex items-center justify-center transition-all active:scale-90" aria-label="Toggle Play">
-      <svg id="music-icon-on" class="w-4 h-4 text-[#d4af37]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-      <svg id="music-icon-off" class="w-4 h-4 text-white/70 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+  <div id="wedding-audio-bar" class="fixed bottom-5 right-4 z-50">
+    <button id="music-play-btn" type="button" class="w-11 h-11 rounded-full bg-[#1b382b] text-[#faf7f2] hover:bg-[#1b382b]/90 border border-[#d4af37]/60 shadow-[0_8px_25px_rgba(0,0,0,0.2)] flex items-center justify-center transition-all active:scale-90 cursor-pointer" aria-label="Toggle Sound" title="Toggle background music">
+      <svg id="music-icon-on" class="w-5 h-5 text-[#d4af37]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+      <svg id="music-icon-off" class="w-5 h-5 text-white/70 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
     </button>
   </div>
 
@@ -1137,7 +1123,7 @@
       </div>
 
       <!-- Continuous Marquee Track -->
-      <div class="film-roll-container relative w-full overflow-hidden select-none py-2" style="--marquee-duration: 50s;">
+      <div class="film-roll-container relative w-full overflow-hidden select-none py-2" style="--marquee-duration: 120s;">
         <!-- Top and bottom film strip gold accent line -->
         <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[#c59b5f]/40 to-transparent pointer-events-none z-10"></div>
         <div class="absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[#c59b5f]/40 to-transparent pointer-events-none z-10"></div>
@@ -1160,7 +1146,7 @@
         <div class="w-full max-w-4xl flex items-center justify-between text-white/80 pt-2 px-2 z-20">
           <div class="text-left">
             <span class="font-sans text-[10px] tracking-[0.25em] uppercase text-[#f5d076] font-semibold block">Memories</span>
-            <span id="lightbox-counter" class="font-serif italic text-white/70 text-sm">1 of 8</span>
+            <span id="lightbox-counter" class="font-serif italic text-white/70 text-sm">1 of 32</span>
           </div>
           <button id="lightbox-close-btn" type="button" class="w-10 h-10 rounded-full border border-white/20 bg-black/50 text-white hover:border-[#f5d076] flex items-center justify-center transition-all cursor-pointer">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -1785,18 +1771,38 @@
 
       /* Continuous Film Roll Gallery & Lightbox */
       const galleryData = [
-        { url: './public/couple-04.jpg', altUrl: './couple-04.jpg', caption: 'Our adventure begins' },
-        { url: './public/couple-05.jpg', altUrl: './couple-05.jpg', caption: 'Joyful moments' },
-        { url: './public/couple-01.jpg', altUrl: './couple-01.jpg', caption: 'Perfect match' },
-        { url: './public/couple-02.jpg', altUrl: './couple-02.jpg', caption: 'Together forever' },
-        { url: './public/couple-03.jpg', altUrl: './couple-03.jpg', caption: 'Cherished times' },
-        { url: './public/gallery-01.jpg', altUrl: './gallery-01.jpg', caption: 'Smiles & laughter' },
-        { url: './public/gallery-02.jpg', altUrl: './gallery-02.jpg', caption: 'Endless love' },
-        { url: './public/gallery-03.jpg', altUrl: './gallery-03.jpg', caption: 'Our forever begins' },
-        { url: './public/gallery-04.jpg', altUrl: './gallery-04.jpg', caption: 'Precious smiles' },
-        { url: './public/gallery-05.jpg', altUrl: './gallery-05.jpg', caption: 'Every heartbeat' },
-        { url: './public/gallery-06.jpg', altUrl: './gallery-06.jpg', caption: 'Golden memories' },
-        { url: './public/gallery-07.jpg', altUrl: './gallery-07.jpg', caption: 'Soulmates' },
+        { url: './gallery-01.jpg', altUrl: './public/gallery-01.jpg', rootUrl: '/gallery-01.jpg', caption: 'Morning coffee & endless smiles', position: 'center' },
+        { url: './gallery-02.jpg', altUrl: './public/gallery-02.jpg', rootUrl: '/gallery-02.jpg', caption: 'Stepping into forever together', position: 'center' },
+        { url: './gallery-03.jpg', altUrl: './public/gallery-03.jpg', rootUrl: '/gallery-03.jpg', caption: 'Side by side, always', position: 'center' },
+        { url: './gallery-04.jpg', altUrl: './public/gallery-04.jpg', rootUrl: '/gallery-04.jpg', caption: 'Timeless monochrome love', position: 'center' },
+        { url: './gallery-05.jpg', altUrl: './public/gallery-05.jpg', rootUrl: '/gallery-05.jpg', caption: 'Strolling through sunny days', position: 'center' },
+        { url: './gallery-06.jpg', altUrl: './public/gallery-06.jpg', rootUrl: '/gallery-06.jpg', caption: 'Walking hand in hand', position: '72% center' },
+        { url: './gallery-07.jpg', altUrl: './public/gallery-07.jpg', rootUrl: '/gallery-07.jpg', caption: 'Quiet afternoons with you', position: 'center' },
+        { url: './gallery-08.jpg', altUrl: './public/gallery-08.jpg', rootUrl: '/gallery-08.jpg', caption: 'Balancing life in laughter', position: 'center' },
+        { url: './gallery-09.jpg', altUrl: './public/gallery-09.jpg', rootUrl: '/gallery-09.jpg', caption: 'Closer than ever', position: 'center' },
+        { url: './gallery-10.jpg', altUrl: './public/gallery-10.jpg', rootUrl: '/gallery-10.jpg', caption: 'Warm sun, warmer smiles', position: 'center' },
+        { url: './gallery-11.jpg', altUrl: './public/gallery-11.jpg', rootUrl: '/gallery-11.jpg', caption: 'Playful hearts, endless joy', position: 'center' },
+        { url: './gallery-12.jpg', altUrl: './public/gallery-12.jpg', rootUrl: '/gallery-12.jpg', caption: 'Writing our favorite chapter', position: 'center' },
+        { url: './gallery-13.jpg', altUrl: './public/gallery-13.jpg', rootUrl: '/gallery-13.jpg', caption: 'Every glance feels like magic', position: 'center 20%' },
+        { url: './gallery-14.jpg', altUrl: './public/gallery-14.jpg', rootUrl: '/gallery-14.jpg', caption: 'Fireside stories & starlight', position: 'center' },
+        { url: './gallery-15.jpg', altUrl: './public/gallery-15.jpg', rootUrl: '/gallery-15.jpg', caption: 'Dancing beneath the fairy lights', position: 'center' },
+        { url: './gallery-16.jpg', altUrl: './public/gallery-16.jpg', rootUrl: '/gallery-16.jpg', caption: 'Lifted in love and laughter', position: 'center' },
+        { url: './gallery-17.jpg', altUrl: './public/gallery-17.jpg', rootUrl: '/gallery-17.jpg', caption: 'Moonlit sands & sweet talks', position: 'center' },
+        { url: './gallery-18.jpg', altUrl: './public/gallery-18.jpg', rootUrl: '/gallery-18.jpg', caption: 'Graceful moments in heritage hues', position: 'center 20%' },
+        { url: './gallery-19.jpg', altUrl: './public/gallery-19.jpg', rootUrl: '/gallery-19.jpg', caption: 'Walking down royal arches', position: 'center' },
+        { url: './gallery-20.jpg', altUrl: './public/gallery-20.jpg', rootUrl: '/gallery-20.jpg', caption: 'Wrapped in timeless tradition', position: 'center' },
+        { url: './gallery-21.jpg', altUrl: './public/gallery-21.jpg', rootUrl: '/gallery-21.jpg', caption: 'A quiet promise in golden light', position: 'center' },
+        { url: './gallery-22.jpg', altUrl: './public/gallery-22.jpg', rootUrl: '/gallery-22.jpg', caption: 'Down on one knee for forever', position: 'center' },
+        { url: './gallery-23.jpg', altUrl: './public/gallery-23.jpg', rootUrl: '/gallery-23.jpg', caption: 'Sealed with a sparkle', position: 'center' },
+        { url: './gallery-24.jpg', altUrl: './public/gallery-24.jpg', rootUrl: '/gallery-24.jpg', caption: 'Garlands of joy & blessings', position: 'center 20%' },
+        { url: './gallery-25.jpg', altUrl: './public/gallery-25.jpg', rootUrl: '/gallery-25.jpg', caption: 'A tender promise', position: 'center 15%' },
+        { url: './gallery-26.jpg', altUrl: './public/gallery-26.jpg', rootUrl: '/gallery-26.jpg', caption: 'Held close under glowing lights', position: 'center 15%' },
+        { url: './gallery-27.jpg', altUrl: './public/gallery-27.jpg', rootUrl: '/gallery-27.jpg', caption: 'Two hearts, one rhythm', position: 'center 15%' },
+        { url: './gallery-28.jpg', altUrl: './public/gallery-28.jpg', rootUrl: '/gallery-28.jpg', caption: 'Golden hour together', position: 'center 20%' },
+        { url: './gallery-29.jpg', altUrl: './public/gallery-29.jpg', rootUrl: '/gallery-29.jpg', caption: 'Toast to endless memories', position: 'center' },
+        { url: './gallery-30.jpg', altUrl: './public/gallery-30.jpg', rootUrl: '/gallery-30.jpg', caption: 'Matching vibes, matching hearts', position: 'center' },
+        { url: './gallery-31.jpg', altUrl: './public/gallery-31.jpg', rootUrl: '/gallery-31.jpg', caption: 'Carefree nights & bright smiles', position: 'center' },
+        { url: './gallery-32.jpg', altUrl: './public/gallery-32.jpg', rootUrl: '/gallery-32.jpg', caption: 'Everyday moments we treasure', position: 'center' },
       ];
 
       const marqueeTrack = document.getElementById('marquee-film-track');
@@ -1812,10 +1818,17 @@
       function openLightbox(idx) {
         currentLightboxIdx = (idx + galleryData.length) % galleryData.length;
         const item = galleryData[currentLightboxIdx];
-        lightboxImg.src = item.url;
+        lightboxImg.dataset.tried = '';
         lightboxImg.onerror = function() {
-          if (this.src.includes('public/')) this.src = item.altUrl;
+          if (!this.dataset.tried) {
+            this.dataset.tried = '1';
+            this.src = item.altUrl;
+          } else if (this.dataset.tried === '1') {
+            this.dataset.tried = '2';
+            this.src = item.rootUrl;
+          }
         };
+        lightboxImg.src = item.url;
         lightboxCaption.textContent = `"${item.caption}"`;
         lightboxCounter.textContent = `${currentLightboxIdx + 1} of ${galleryData.length}`;
         lightboxModal.classList.remove('hidden');
@@ -1843,7 +1856,7 @@
             card.className = 'group/card relative cursor-pointer shrink-0 transition-transform duration-500 ease-out hover:-translate-y-1';
             card.innerHTML = `
               <div class="relative h-[220px] sm:h-[270px] w-[160px] sm:w-[195px] rounded-2xl overflow-hidden border border-[#c59b5f]/40 bg-[#FAF7F2] shadow-[0_6px_20px_rgba(0,0,0,0.06)] group-hover/card:shadow-[0_12px_28px_rgba(197,155,95,0.25)] group-hover/card:border-[#c59b5f] transition-all duration-500">
-                <img src="${item.url}" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='${item.altUrl}';}" alt="${item.caption}" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover/card:scale-105" />
+                <img src="${item.url}" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='${item.altUrl}';}else if(this.dataset.tried==='1'){this.dataset.tried='2';this.src='${item.rootUrl}';}" alt="${item.caption}" decoding="async" style="object-position: ${item.position || 'center'};" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover/card:scale-105" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover/card:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3 text-center">
                   <p class="font-serif italic text-white text-xs drop-shadow-md">"${item.caption}"</p>
                   <span class="font-sans text-[8px] uppercase tracking-widest text-[#f5d076] mt-1">Tap to enlarge</span>

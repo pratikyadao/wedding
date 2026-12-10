@@ -2,6 +2,10 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/bride",
+      "destination": "/bride-wedding-card.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
