@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:groom": "vite build && node -e \"require('fs').copyFileSync('dist/wedding-card.html','dist/index.html')\"",
     "lint": "oxlint",
     "preview": "vite preview"
   },
